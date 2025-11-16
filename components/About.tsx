@@ -74,10 +74,10 @@ export default function About() {
               <motion.div
                 variants={cardVariants}
                 whileHover={{ y: -4 }}
-                className="group relative bg-[#0a0a0a] border border-[#222222] rounded-xl p-6 hover:border-[#333333] transition-all duration-300"
+                className="group relative bg-[#0f0f0f] border border-[#333333] rounded-xl p-6 hover:border-[#444444] transition-all duration-300 backdrop-blur-sm"
               >
                 {/* Icon */}
-                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#11468f]/20 to-[#11468f]/5 border border-[#11468f]/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#11468f]/30 to-[#11468f]/10 border border-[#11468f]/30 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                   <svg
                     className="w-6 h-6 text-[#11468f]"
                     fill="none"
@@ -95,7 +95,7 @@ export default function About() {
 
                 {/* Content */}
                 <h3 className="text-white text-xl font-semibold mb-2">Growth</h3>
-                <p className="text-[#9ca3af] text-sm leading-relaxed">
+                <p className="text-[#b0b0b0] text-sm leading-relaxed">
                   Our mission is to drive growth & improve progress.
                 </p>
 
@@ -107,10 +107,10 @@ export default function About() {
               <motion.div
                 variants={cardVariants}
                 whileHover={{ y: -4 }}
-                className="group relative bg-[#0a0a0a] border border-[#222222] rounded-xl p-6 hover:border-[#333333] transition-all duration-300"
+                className="group relative bg-[#0f0f0f] border border-[#333333] rounded-xl p-6 hover:border-[#444444] transition-all duration-300 backdrop-blur-sm"
               >
                 {/* Icon */}
-                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#da1212]/20 to-[#da1212]/5 border border-[#da1212]/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#da1212]/30 to-[#da1212]/10 border border-[#da1212]/30 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                   <svg
                     className="w-6 h-6 text-[#da1212]"
                     fill="none"
@@ -128,7 +128,7 @@ export default function About() {
 
                 {/* Content */}
                 <h3 className="text-white text-xl font-semibold mb-2">Revenue</h3>
-                <p className="text-[#9ca3af] text-sm leading-relaxed">
+                <p className="text-[#b0b0b0] text-sm leading-relaxed">
                   Our mission is to drive growth & improve progress.
                 </p>
 
@@ -170,13 +170,13 @@ export default function About() {
             className="relative hidden lg:block"
           >
             <div className="relative w-full aspect-square max-w-[600px] mx-auto">
-              {/* Main Gradient Orb */}
-              <div className="absolute inset-0 bg-gradient-to-br from-[#11468f]/20 via-[#da1212]/10 to-transparent rounded-[40px] blur-3xl" />
+              {/* Main Gradient Orb - INCREASED OPACITY */}
+              <div className="absolute inset-0 bg-gradient-to-br from-[#11468f]/30 via-[#da1212]/20 to-transparent rounded-[40px] blur-3xl" />
 
               {/* Geometric Grid */}
-              <div className="absolute inset-0 rounded-[40px] border border-[#222222] bg-gradient-to-br from-[#0a0a0a] to-black overflow-hidden">
-                {/* Grid Pattern */}
-                <div className="absolute inset-0 opacity-20">
+              <div className="absolute inset-0 rounded-[40px] border border-[#333333] bg-gradient-to-br from-[#0a0a0a] to-black overflow-hidden">
+                {/* Grid Pattern - INCREASED OPACITY FROM 20% TO 50% */}
+                <div className="absolute inset-0 opacity-50">
                   <svg width="100%" height="100%">
                     <defs>
                       <pattern
@@ -188,7 +188,7 @@ export default function About() {
                         <path
                           d="M 40 0 L 0 0 0 40"
                           fill="none"
-                          stroke="#333333"
+                          stroke="#555555"
                           strokeWidth="1"
                         />
                       </pattern>
@@ -197,24 +197,24 @@ export default function About() {
                   </svg>
                 </div>
 
-                {/* Animated Gradient Circles */}
+                {/* Animated Gradient Circles - INCREASED OPACITY */}
                 <motion.div
                   animate={{
                     scale: [1, 1.2, 1],
-                    opacity: [0.3, 0.5, 0.3],
+                    opacity: [0.5, 0.7, 0.5],
                   }}
                   transition={{
                     duration: 4,
                     repeat: Infinity,
                     ease: "easeInOut",
                   }}
-                  className="absolute top-1/4 right-1/4 w-64 h-64 bg-gradient-to-br from-[#11468f]/30 to-transparent rounded-full blur-2xl"
+                  className="absolute top-1/4 right-1/4 w-64 h-64 bg-gradient-to-br from-[#11468f]/40 to-transparent rounded-full blur-2xl"
                 />
 
                 <motion.div
                   animate={{
                     scale: [1, 1.3, 1],
-                    opacity: [0.2, 0.4, 0.2],
+                    opacity: [0.4, 0.6, 0.4],
                   }}
                   transition={{
                     duration: 5,
@@ -222,10 +222,10 @@ export default function About() {
                     ease: "easeInOut",
                     delay: 1,
                   }}
-                  className="absolute bottom-1/4 left-1/4 w-72 h-72 bg-gradient-to-br from-[#da1212]/20 to-transparent rounded-full blur-3xl"
+                  className="absolute bottom-1/4 left-1/4 w-72 h-72 bg-gradient-to-br from-[#da1212]/30 to-transparent rounded-full blur-3xl"
                 />
 
-                {/* Floating Elements */}
+                {/* Floating Elements - INCREASED BORDER OPACITY */}
                 <motion.div
                   animate={{
                     y: [0, -20, 0],
@@ -236,7 +236,7 @@ export default function About() {
                     repeat: Infinity,
                     ease: "easeInOut",
                   }}
-                  className="absolute top-1/3 left-1/3 w-24 h-24 border border-[#11468f]/30 rounded-xl rotate-12"
+                  className="absolute top-1/3 left-1/3 w-24 h-24 border-2 border-[#11468f]/50 rounded-xl rotate-12"
                 />
 
                 <motion.div
@@ -249,12 +249,12 @@ export default function About() {
                     repeat: Infinity,
                     ease: "easeInOut",
                   }}
-                  className="absolute bottom-1/3 right-1/3 w-32 h-32 border border-[#da1212]/30 rounded-2xl -rotate-12"
+                  className="absolute bottom-1/3 right-1/3 w-32 h-32 border-2 border-[#da1212]/50 rounded-2xl -rotate-12"
                 />
 
-                {/* Center Spotlight */}
+                {/* Center Spotlight - INCREASED OPACITY */}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-40 h-40 bg-gradient-to-br from-white/5 to-transparent rounded-full blur-xl" />
+                  <div className="w-40 h-40 bg-gradient-to-br from-white/10 to-transparent rounded-full blur-xl" />
                 </div>
               </div>
 
@@ -263,7 +263,7 @@ export default function About() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.8 }}
-                className="absolute -top-8 -left-8 bg-[#0a0a0a] border border-[#222222] rounded-xl p-4 shadow-2xl backdrop-blur-xl"
+                className="absolute -top-8 -left-8 bg-[#0a0a0a] border border-[#333333] rounded-xl p-4 shadow-2xl backdrop-blur-xl"
               >
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#11468f] to-[#11468f]/50 flex items-center justify-center">
@@ -283,7 +283,7 @@ export default function About() {
                   </div>
                   <div>
                     <div className="text-white font-semibold text-sm">98.5%</div>
-                    <div className="text-[#666666] text-xs">Efficiency</div>
+                    <div className="text-[#888888] text-xs">Efficiency</div>
                   </div>
                 </div>
               </motion.div>
@@ -292,7 +292,7 @@ export default function About() {
                 initial={{ opacity: 0, y: -20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 1.0 }}
-                className="absolute -bottom-8 -right-8 bg-[#0a0a0a] border border-[#222222] rounded-xl p-4 shadow-2xl backdrop-blur-xl"
+                className="absolute -bottom-8 -right-8 bg-[#0a0a0a] border border-[#333333] rounded-xl p-4 shadow-2xl backdrop-blur-xl"
               >
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#da1212] to-[#da1212]/50 flex items-center justify-center">
@@ -312,7 +312,7 @@ export default function About() {
                   </div>
                   <div>
                     <div className="text-white font-semibold text-sm">24/7</div>
-                    <div className="text-[#666666] text-xs">Uptime</div>
+                    <div className="text-[#888888] text-xs">Uptime</div>
                   </div>
                 </div>
               </motion.div>

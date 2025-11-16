@@ -99,10 +99,10 @@ export default function Hero() {
       {/* Hero Content */}
       <div className="relative z-10 px-6 lg:px-12 pt-20 lg:pt-32 pb-20">
         <div className="max-w-[1400px] mx-auto">
-          <div className="max-w-[1000px]">
+          <div className="max-w-[600px] lg:max-w-[700px]">
             {/* Main Headline with Typing Animation */}
             <div className="mb-8">
-              <h1 className="text-[56px] sm:text-[72px] lg:text-[88px] leading-[1.1] font-semibold text-white tracking-tight">
+              <h1 className="text-[32px] sm:text-[42px] lg:text-[52px] xl:text-[56px] leading-[1.2] font-semibold text-white tracking-tight">
                 {displayedText}
                 <motion.span
                   animate={{ opacity: [1, 0] }}
@@ -123,7 +123,7 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 1.6 }}
-                className="text-[#9ca3af] text-[18px] lg:text-[20px] leading-relaxed"
+                className="text-[#9ca3af] text-[16px] lg:text-[18px] leading-relaxed"
               >
                 {/* Word-by-word animation */}
                 {['Meet', 'the', 'system', 'for', 'intelligent', 'workspace', 'management.'].map((word, index) => (
@@ -142,7 +142,7 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 2.0 }}
-                className="text-[#9ca3af] text-[18px] lg:text-[20px] leading-relaxed"
+                className="text-[#9ca3af] text-[16px] lg:text-[18px] leading-relaxed"
               >
                 {['Streamline', 'operations,', 'workflows,', 'and', 'office', 'efficiency.'].map((word, index) => (
                   <motion.span
@@ -196,8 +196,8 @@ export default function Hero() {
       <motion.div
         initial={{ opacity: 0, x: 100, y: 50 }}
         animate={{ opacity: 1, x: 0, y: 0 }}
-        transition={{ duration: 1, delay: 0.8, ease: 'easeOut' }}
-        className="absolute right-0 top-1/2 -translate-y-1/4 w-[55%] hidden lg:block pointer-events-none"
+        transition={{ duration: 1, delay: 0.8, ease: [0.4, 0.0, 0.2, 1] }}
+        className="absolute right-0 top-1/2 -translate-y-1/4 w-[50%] xl:w-[48%] hidden lg:block pointer-events-none"
         style={{
           transform: 'translateY(-20%) rotate(-2deg)',
         }}
